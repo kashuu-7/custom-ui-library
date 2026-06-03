@@ -29,7 +29,7 @@ function App() {
     <div style={{ padding: '40px', backgroundColor: '#f9f9f9', minHeight: '100vh', fontFamily: 'sans-serif' }}>
       <h3 style={{margin:'0 0 16px', color: '#4a5568', fontSize: '14px', letterSpacing: '1px', fontWeight: 'bold'}}>BUTTONS</h3>
       
-      <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+      <div style={{ display: 'flex', gap: '12px',flexWrap:'wrap', alignItems: 'center' }}>
         <Button variant="primary">✓ Primary</Button>
         <Button variant="ghost">Ghost</Button>
         <Button variant="danger">🗑 Danger</Button>
