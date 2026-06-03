@@ -1,0 +1,43 @@
+.custom-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 50px; /* Full round corner */
+  border: 1px solid transparent;
+}
+
+.badge-icon {
+  font-size: 12px;
+}
+
+/* Info Badge (Blue) */
+.badge-info {
+  background-color: #ebf8ff;
+  color: #2b6cb0;
+  border-color: #bee3f8;
+}
+
+/* Success Badge (Green) */
+.badge-success {
+  background-color: #f0fff4;
+  color: #2f855a;
+  border-color: #c6f6d5;
+}
+
+/* Warning Badge (Yellow/Orange) */
+.badge-warning {
+  background-color: #fffaf0;
+  color: #dd6b20;
+  border-color: #feebc8;
+}
+
+/* Error Badge (Red) */
+.badge-error {
+  background-color: #fff5f5;
+  color: #c53030;
+  border-color: #fed7d7;
+}

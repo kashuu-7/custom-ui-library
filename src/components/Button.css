@@ -1,0 +1,56 @@
+.custom-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+/* Variants */
+.btn-primary,
+.btn-ghost,
+.btn-danger,
+.btn-small,
+.btn-medium {
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #e2e8f0;
+  padding: 8px 12px;
+}
+.btn-primary:hover,
+.btn-ghost:hover {
+  background-color: #edf2f7;
+}
+
+.btn-danger:hover {
+  background-color: #fff0f0;
+}
+
+/* Loading State */
+.custom-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.spinner-container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-spinner {
+  width: 10px;
+  height: 10px;
+  border: 2px solid #718096;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

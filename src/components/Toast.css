@@ -1,0 +1,58 @@
+.custom-toast {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  max-width: 300px;
+  font-family: inherit;
+}
+
+.toast-icon {
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+.toast-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.toast-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.toast-message {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* Success Toast (Green) */
+.toast-success {
+  background-color: #f0fff4;
+  color: #276749;
+  border-color: #c6f6d5;
+}
+.toast-success .toast-title {
+  color: #1c452f;
+}
+
+/* Error Toast (Red) */
+.toast-error {
+  background-color: #fff5f5;
+  color: #9b2c2c;
+  border-color: #fed7d7;
+}
+.toast-error .toast-title {
+  color: #742a2a;
+}
+
+/* Info Toast (Blue) */
+.toast-info {
+  background-color: #ebf8ff;
+  color: #2b6cb0;
+  border-color: #bee3f8;
+}

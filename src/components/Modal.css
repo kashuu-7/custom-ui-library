@@ -1,0 +1,85 @@
+/* Yeh overlay ab sirf apne showcase wale container ke andar dikhega */
+.custom-modal-overlay {
+  width: 100%;
+  background-color: #a3a3a3; /* Pic wala bilkul sateek gray color */
+  padding: 50px 0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+  position: relative;
+}
+
+/* Main Modal Box */
+.custom-modal-box {
+  background-color: #ffffff;
+  border-radius: 12px;
+  width: 280px; /* Chota aur compact box jaise pic mein hai */
+  padding: 24px 20px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.custom-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.custom-modal-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+/* Pic wala specific blue outline close button */
+.custom-modal-close-wrapper {
+  background: none;
+  border: 2px solid #0284c7; /* Dark Blue Border */
+  color: #1e293b;
+  border-radius: 6px;
+  width: 32px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.custom-modal-body {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+/* Buttons ka standard alignment */
+.custom-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.modal-btn-cancel, .modal-btn-delete {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  transition: all 0.2s;
+}
+
+.modal-btn-cancel:hover {
+  background-color: #f8fafc;
+}
+
+.modal-btn-delete:hover {
+  background-color: #f8fafc;
+}
