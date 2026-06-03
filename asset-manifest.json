@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/custom-ui-library/static/css/main.8a25ed6b.css",
+    "main.js": "/custom-ui-library/static/js/main.e5f6fbd4.js",
+    "index.html": "/custom-ui-library/index.html",
+    "main.8a25ed6b.css.map": "/custom-ui-library/static/css/main.8a25ed6b.css.map",
+    "main.e5f6fbd4.js.map": "/custom-ui-library/static/js/main.e5f6fbd4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8a25ed6b.css",
+    "static/js/main.e5f6fbd4.js"
+  ]
+}
